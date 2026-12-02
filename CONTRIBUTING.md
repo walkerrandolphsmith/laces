@@ -10,7 +10,7 @@ Submit features  requests and issues to the [issue tracker](https://github.com/w
 First Time? Get up a running:
 ```
 git clone git@github.com:walkerrandolphsmith/laces.git
-cd ./stringy
+cd laces
 npm install
 ```
 This repository is divided into multiple scoped npm packages. That means
